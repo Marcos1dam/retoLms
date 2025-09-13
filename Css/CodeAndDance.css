@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/* Importa la fuente 'Poppins' desde Google Fonts con varios grosores. */
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-decoration: none;
+	list-style: none;
+}
+/* Resetea los márgenes, paddings, y estilos por defecto del navegador. 
+   Aplica box-sizing para que el padding y el borde no aumenten el tamaño total. */
+h1 {
+	font-size: 70px;
+	color: #150303;
+	text-transform: uppercase;
+	font-weight: 800;
+	text-align: center;
+}
+/* Estilo para los encabezados h1: muy grandes, oscuros, mayúsculas y centrados. */
+
+h2 {
+	font-size: 50px;
+	color: #150303;
+	text-transform: uppercase;
+	font-weight: 600;
+	text-align: center;
+}
+/* Estilo para los encabezados h2, un poco más pequeños que h1. */
+body {
+	font-family: 'Poppins', sans-serif;
+}
+/* Aplica la fuente Poppins al texto del cuerpo del documento. */
+
+iframe {
+	width: 100%; 
+    height: 700px;
+	border-radius: 5px;
+}
+/* Ajusta el iframe  al ancho completo y le da una altura fija. 
+   También aplica bordes redondeados. */
+.cuerpo .swiper-button-prev::after { 
+	font-size: 25px;
+}
+
+.cuerpo .swiper-button-next::after { 
+	font-size: 25px;
+}
+/* Cambia el tamaño de los íconos de navegación del slider (prev/next). */
+.cuerpo .swiper-button-next {
+	color:#DB2418;
+} 
+
+.cuerpo .swiper-button-prev {
+	color: #DB241B;
+}
+/* Colorea los botones de navegación del slider. */
+.swiper-pagination-bullet {
+	background-color: #D3D2D2;
+	opacity: 1;
+}
+/* Estilo para los puntos de paginación del slider: color gris claro. */
+.swiper-pagination-active {
+	background-color: #DB241B
+}
+/* Paginación activa del slider en color rojo oscuro. */
+.header-content {
+	padding-bottom: 50px;
+}
+/* Espaciado inferior para la cabecera. */
+.slider {
+	display: flex;
+	align-items: center;
+}
+/* El slider se organiza en fila con Flexbox, alineado al centro verticalmente. */
+.slider-txt {
+	margin-left: 85px;
+	width: 50%;
+}
+/* Espaciado izquierdo y ancho del texto en el slider. */
+.slider-txt h1 {
+	font-size: 70px;
+	color: #150303;
+	text-transform: uppercase;
+	font-weight: 800;
+}
+/* Refuerza los estilos del h1 dentro del slider. */
+.slider-txt p {
+	font-size: 20px;
+	color: #666565;
+}
+/* Texto descriptivo en el slider. */
+.botones {
+	margin-top: 50px;
+}
+/* Espaciado superior para la sección de botones. */
+.btn-1 {
+	display: inline-block;
+	padding: 15px 35px;
+	border: 2px solid #6b0000;
+	color: #212121;
+	font-weight: 800;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	margin-right: 20px;
+	border-radius: 50px;
+}
+/* Botón con borde, texto en mayúsculas y esquinas redondeadas. */
+.btn-1:hover{
+	background-color:#6b0000;
+	color: #ffffff;
+}
+/* Efecto hover para el botón: cambia fondo y color del texto. */
+.slider-img {
+	width: 50%;
+}
+/* Tamaño de la imagen del slider (ocupa la mitad del contenedor). */
+.slider-img img {
+		display: block;
+		margin: 0 auto;
+		max-width: 100%;
+		width: 80%;
+}
+/* Centra la imagen, evita desbordes y ajusta su tamaño. */
+.map {
+	filter: sepia(60%) contrast(90%);
+}
+/* Aplica un filtro visual (sepia y contraste) al mapa. */
+
+@media(max-width: 991px){
+/* Estilos para pantallas pequeñas (responsive design). */
+.header-content {
+	padding: 30px;
+	margin-top: 100px;
+}
+
+.slider {
+	flex-direction: column;
+}
+
+.slider-txt {
+	margin-left: 0;
+	width: 100%;
+	text-align: center;
+	margin-bottom: 50px;
+}
+.info{
+	color: red;
+}
+.slider-txt h1 {
+	 font-size: 50px;
+}
+
+.slider-txt p {
+	font-size: 16px;
+}
+
+.btn-1 {
+	padding: 10px 25px;
+	font-size: 14px;
+}
+
+.slider-img {
+	text-align: center
+}
+
+
+.swiper-horizontal › .swiper-pagination-bullets,
+.swiper-pagination-bullets, .swiper-pagination-horizontal,
+.swiper-pagination-custom,
+.swiper-pagination-fraction {
+	bottom: -7px;
+}
+/* Estos estilos aseguran que la web se vea bien también en tablets o móviles. */

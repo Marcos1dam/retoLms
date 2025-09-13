@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Definición del tipo para contacto -->
+    <xs:complexType name="contactoType">
+        <xs:choice>
+            <xs:sequence>
+                <xs:element name="telefono1" type="telefonoType"/>
+                <xs:element name="direccion1" type="xs:string"/>
+            </xs:sequence>
+            <xs:sequence>
+                <xs:element name="telefono2" type="telefonoType"/>
+                <xs:element name="direccion2" type="xs:string"/>
+            </xs:sequence>
+        </xs:choice>
+    </xs:complexType>
+
+    <!-- Definición del tipo para teléfono -->
+    <xs:simpleType name="telefonoType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="\d{9}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Definición del tipo para DNI -->
+    <xs:simpleType name="dniType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="\d{8}[A-Z]"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Definición del tipo para email -->
+    <xs:simpleType name="emailType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Definición del tipo para precio -->
+    <xs:simpleType name="precioType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Definición del tipo para plazas -->
+    <xs:simpleType name="plazasType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="1"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Definición del tipo para bailarin -->
+    <xs:complexType name="bailarinType">
+        <xs:sequence>
+            <xs:element name="nombre" type="xs:string"/>
+            <xs:element name="apellido" type="xs:string"/>
+            <xs:element name="contacto" type="contactoType"/>
+        </xs:sequence>
+        <xs:attribute name="dni" type="dniType" use="required"/>
+    </xs:complexType>
+
+    <!-- Definición del tipo para profesor -->
+    <xs:complexType name="profesorType">
+        <xs:sequence>
+            <xs:element name="nombre" type="xs:string"/>
+            <xs:element name="apellido" type="xs:string"/>
+            <xs:element name="salario" type="xs:decimal"/>
+            <xs:element name="email" type="emailType"/>
+            <xs:element name="administrador" type="xs:boolean"/>
+            <xs:element name="cursos">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="curso" maxOccurs="unbounded">
+                            <xs:complexType>
+                                <xs:attribute name="id" type="xs:integer" use="required"/>
+                                <xs:attribute name="tipo" type="xs:string" use="required"/>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:integer" use="required"/>
+    </xs:complexType>
+
+    <!-- Definición del tipo para curso -->
+    <xs:complexType name="cursoType">
+        <xs:sequence>
+            <xs:element name="tipo" type="xs:string"/>
+            <xs:element name="horario" type="xs:string"/>
+            <xs:element name="nivel" type="xs:string"/>
+            <xs:element name="precio" type="precioType"/>
+            <xs:element name="plazas" type="plazasType"/>
+            <xs:element name="profesor" type="xs:integer"/>
+            <xs:element name="bailarines">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="bailarin" maxOccurs="unbounded">
+                            <xs:complexType>
+                                <xs:attribute name="dni" type="dniType" use="required"/>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+            <xs:element name="fecha_inicio" type="xs:date"/>
+            <xs:element name="fecha_fin" type="xs:date"/>
+        </xs:sequence>
+        <xs:attribute name="id" type="xs:integer" use="required"/>
+    </xs:complexType>
+
+    <!-- Definición del elemento raíz CodeAndDance -->
+    <xs:element name="CodeAndDance">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="cursos">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="curso" type="cursoType" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="profesores">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="profesor" type="profesorType" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="bailarines">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="bailarin" type="bailarinType" maxOccurs="unbounded"/>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

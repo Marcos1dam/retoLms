@@ -1,0 +1,175 @@
+/* Quitamos margin y padding de la página y ponemos los estilos de letra */
+*{
+	margin: 0;
+}
+/* Elimina márgenes por defecto de todos los elementos */
+/* Estilo para el cuerpo principal */
+.cuerpo {
+   flex: 1; /* Esto asegura que el contenido ocupe el espacio disponible */
+   padding-top: 100px; /* Ajusta el padding para que no se superponga con el header */
+}
+/* Estilo del encabezado (header) */
+header{
+	background: #e25353;/* Color de fondo del header */
+	width: 100%;
+	position: fixed;/* Lo deja fijo en la parte superior */
+	top: 0;
+	left: 0;
+	display: flex;
+	justify-content: space-between;/* Distribuye espacio entre los elementos */
+	align-items: center;
+	padding: 0 5%;
+	height: 100px;
+	z-index: 10;/* Lo coloca por encima de otros elementos */
+}
+
+.logo{
+	height:90px;
+	width: auto;
+}
+/* Tamaño del logo */
+.menu {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+/* Estilo del menú de navegación */
+.menu .item a {
+	text-transform: capitalize;
+	margin: 10px;
+	font-size: 20px;
+	font-weight: 600;
+	color: #000000;
+	text-decoration: 0;
+}
+
+/* Efectos de cambio de color para los enlaces*/
+.menu .item a:hover {
+	color: #610000;
+}
+
+#menu{
+	display: none;
+}
+/* Checkbox oculto para controlar el menú desplegable en móviles */
+/* Efecto hover para los ítems del menú */
+.menu-icono{
+	width: 50px;
+	border: 1px solid #610000;
+	border-radius: 15px;
+}
+/* Icono del menú */
+/* Display para que no aparezca aún */
+label.hola{
+	cursor: pointer;
+	display: none;
+}
+
+.menu .btn a{
+	text-transform: capitalize;
+	font-size: 20px;
+	padding: 10px 24px;
+	border-radius: 15px;
+	background-color: #6b0000;
+	color: #ffffff;
+	font-weight: 600;
+	text-decoration: 0;
+}
+/* Estilo para el botón especial dentro del menú */
+/* Efectos para el botón  de formulario */
+.menu .btn a:hover {
+	background-color:  #e25353;
+}
+
+.iconos a{
+	margin: 10px; 
+	text-decoration: 0;
+	color: black;
+}
+
+.iconos a:hover {
+	color: #6b0000;
+}
+
+/* Footer */
+footer {
+	width: 100%;
+	background: #e25353; 
+    color: #fff; 
+    padding: 20px 0;
+    text-align: center;
+	font-size: 15px;
+}
+
+.redes_sociales i{
+	padding: 5px;
+	cursor: pointer;
+}
+
+footer img{
+	margin-top: 10px;
+	border: 1px solid #fff;
+	border-radius: 5px;
+	height: 50px;
+}
+button {
+    background-color: #fad411;
+    border: none;
+    padding: 10px 20px;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c9302c;
+   
+}
+
+/* Forma de hacer que el menú desplejable aparezca cuando la pantalla es igual o inferior a 1200px */
+@media(max-width:1350px){
+	.menu{
+		padding: 30px;
+		margin: 0;
+	}
+	
+	label.hola{
+		display: initial;
+	}	
+	
+	/* Darle color de fondo al menú */
+	.menu{
+		background-color: #fff4e6;
+		position: absolute;
+		top: 100%;
+		left: 0;
+		right: 0;
+		display: none;
+	}
+	
+	.item {
+		margin: 0 0 20px 0;
+		width: 100%;
+	}
+	
+	.btn a{
+		width: 100px;
+	}
+	
+	/* Mostrar el menú desplegable */
+	#menu:checked~.menu{
+		display: initial;
+	}
+
+	footer {
+		width: 100%;
+		padding: 15px 0;
+		font-size: 12px;
+	}
+
+	footer img{
+		height: 30px;
+	}
+}

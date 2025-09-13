@@ -1,0 +1,364 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+	<!-- Añadimos la etiqueta que se asegura de que el navegador interprete y muestre correctamente cualquier tipo de carácter -->
+	<meta charset="utf-8" />
+	<!-- Esta etiqueta se asegura que la página web se ajuste correctamente al tamaño de la pantalla del dispositivo -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CODE AND DANCE</title>
+	<!-- Enlazamos con los CSS -->
+	<link rel="stylesheet" href="../Css/HeaderFooter.css">
+	<link rel="stylesheet" href="../Css/CodeAndDance.css">
+	<!-- Buscamos como añadir un logo en el head -->
+	<link rel="icon" type="image/png" href="../Img/CodeAndDance.png" sizes="144x144">
+	<!-- Esta etiqueta nos permite usar los iconos de Font Awesome -->
+	<script src="https://kit.fontawesome.com/353c22a094.js" crossorigin="anonymous"></script>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+</head>
+
+<body>
+	<header id="header">
+		<a href="CodeAndDance.html">
+			<img src="../Img/CodeAndDance.png" class="logo" alt="Logo de CTRL + GRILL">
+		</a>
+		<nav class="iconos">
+			<a href="https://maps.app.goo.gl/6ZRzVCcnoWmrpr3V7" target="_blank">
+				<i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+			</a>
+			<!-- Este es un enlace interno que nos lleva a nuestro número de teléfono-->
+			<a href="#telefono">
+				<i class="fa-solid fa-phone" aria-hidden="true"></i>
+			</a>
+		</nav>
+		<!-- La etiqueta <label> permite que el icono de menú desplegable sea clicable-->
+		<input type="checkbox" id="menu" />
+		<label class="hola" for="menu">
+			<img src="../IMG/Menu1.png" class="menu-icono" alt="Icono del menú">
+		</label>
+		<!-- Añadimos una lista desordenada para el menu desplegable con enlaces locales que es responsive-->
+		<ul class="menu">
+			<li class="item"><a href="#cursos">Nuestros cursos</a></li>
+			<li class="item"><a href="#quienesSomos">¿Quiénes somos?</a></li>
+			<li class="item"><a href="#nuestrosProfesores">Conoce a nuestros profesores</a></li>
+			<li class="btn"><a href="FormularioInscripcion.html">Ven a bailar con nosotros</a></li>
+		</ul>
+	</header>
+	<div class="cuerpo">
+		<h1>Bienvenide a Code And Dance</h1>
+		<!-- Así añadimos el video de youtube con la etiqueta -->
+		<iframe width="560" height="315" src="https://www.youtube.com/embed/zKTSw07mGRQ?si=TqhOsOhnec_biwW7"
+			title="YouTube video player" frameborder="0"
+			allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+			referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+		<!-- Creamos la section  para usarlo en el CSS y script para que haga el efecto de carrusel con las imagenes y textos-->
+		<div class="header-content container">
+			<h2 id="cursos">Descubre nuestros cursos de baile</h2>
+			<div class="swiper mySwiper-1">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-txt">
+								<h1>Salsa</h1>
+								<p>
+									La salsa es un baile vibrante y lleno de energía, originario de los barrios latinos
+									de Nueva York, pero con raíces profundas en Cuba y Puerto Rico. Con sus movimientos
+									rápidos, giros fascinantes y un ritmo contagioso, la salsa te invita a expresar
+									emociones a través del cuerpo y a conectarte con la música de una manera única.
+								</p>
+								<div class="botones">
+									<a href="FormularioInscripcion.html" class="btn-1">Inscribirse</a>
+								</div>
+								
+								<div class="info" id="contenido"></div>
+									
+							</div>
+							<div class="slider-img">
+								<img src="../Img/Bachata.jpg" alt="Bachata">
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-txt">
+								<h1>Bachata</h1>
+								<p>
+									La bachata es un baile originario de la República Dominicana que combina movimientos
+									sensuales y románticos con una música melódica y apasionada. Con su compás
+									característico y sus pasos sencillos pero llenos de emoción, la bachata te permite
+									conectar no solo con tu pareja, sino también con las emociones que la música
+									transmite.
+								</p>
+								<div class="botones">
+									<a href="FormularioInscripcion.html" class="btn-1">Inscribirse</a>
+								</div>
+								<div class="info" id="contenidoBachata"></div>
+							</div>
+							<div class="slider-img">
+								<img src="../Img/Salsa.jpg" alt="">
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-txt">
+								<h1>Cumbia</h1>
+								<p>
+									La cumbia es un baile lleno de historia y sabor, originario de Colombia, que ha
+									viajado por toda América Latina. Con su contagioso ritmo y pasos característicos, la
+									cumbia es una celebración del folclore y la cultura popular, invitando a todos a
+									moverse al compás de su música festiva y alegre.
+								</p>
+								<div class="botones">
+									<a href="FormularioInscripcion.html" class="btn-1">Inscribirse</a>
+								</div>
+								<div class="info" id="contenidoCumbia"></div>
+							</div>
+							<div class="slider-img">
+								<img src="../Img/Cumbia.jpg" alt="">
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-txt">
+								<h1>Flamenco</h1>
+								<p>
+									El flamenco es un arte que trasciende generaciones, originario del sur de España,
+									con una fusión única de música, danza y canto. Con su intensidad emocional, el
+									flamenco expresa una amplia gama de sentimientos, desde la alegría hasta la
+									melancolía, a través de sus movimientos llenos de fuerza y gracia.
+								</p>
+								<div class="botones">
+									<a href="FormularioInscripcion.html" class="btn-1">Inscribirse</a>
+								</div>
+								<div class="info" id="contenidoFlamenco"></div>
+							</div>
+							<div class="slider-img">
+								<img src="../Img/Flamenco.jpg" alt="">
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-button-next"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-pagination"></div>
+			</div>
+		</div>
+
+		<h3 id="quienesSomos">Code and Dance: Donde la programación y el baile se fusionan.</h3>
+		<br>
+		<p>Fundada en 2025 por cuatro jóvenes apasionados por la tecnología y el baile, <strong>Code and Dance</strong>
+			nace con el propósito de ofrecer una experiencia única que une lo mejor de dos mundos. Como estudiantes de
+			programación y entusiastas del ritmo, queríamos crear un espacio donde la creatividad y la tecnología se
+			encuentren con la música y el movimiento.</p>
+		<br>
+		<p>En nuestra academia, no solo aprenderás los pasos de salsa, bachata, cumbia y flamenco, sino también serás
+			parte de una comunidad dinámica que celebra el arte del baile mientras explora las posibilidades infinitas
+			que la tecnología puede ofrecer al mundo del ritmo.</p>
+		<br>
+		<p>¡Ven y únete a nosotros en este viaje, donde el código y la danza se convierten en una forma de expresión
+			única!</p>
+
+		<div class="header-content container">
+			<h2 id="nuestrosProfesores">Nuestros profesores</h2>
+			<div class="swiper mySwiper-1">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-img">
+								<img src="../Img/Karen.png" alt="Karen">
+							</div>
+							<div class="slider-txt">
+								<h1>Karen Meza</h1>
+								<p>
+									Karen es una apasionada bailarina y profesora de bachata, conocida por su estilo
+									único y su energía contagiosa. Con años de experiencia, sabe cómo guiar a sus
+									estudiantes a dominar los pasos y disfrutar del baile con cada clase. Su enfoque se
+									centra en la conexión, la técnica y la diversión, creando un ambiente motivador y
+									dinámico.
+								</p>
+								<br>
+								<p>
+									¡Ven a aprender bachata con Karen y déjate llevar por su pasión y estilo!
+								</p>
+								<div class="info" id="contenidoKaren"></div>
+								 <!-- Formulario de Modificación -->
+								<div id="form-modificar" style="display:none; background:#fff; padding:20px; border:1px solid #ccc; margin-top:20px;">
+									<h3>Modificar Bailarín</h3>
+									<form id="form-modificar" action="../Php/modificarBailarin.php" method="POST">
+									  <input type="hidden" name="dni" id="mod-dni">
+									  <label>Nombre:</label><br>
+									  <input type="text" name="nombre" id="mod-nombre"><br>
+									  <label>Apellido:</label><br>
+									  <input type="text" name="apellido" id="mod-apellido"><br>
+									  <label>Teléfono:</label><br>
+									  <input type="text" name="telefono" id="mod-telefono"><br>
+									  <label>Dirección:</label><br>
+									  <input type="text" name="direccion" id="mod-direccion"><br><br>
+									  <button type="submit">Guardar Cambios</button>
+									  <button type="button" onclick="cerrarFormularioModificar()">Cancelar</button>
+									</form>
+								</div>
+								<!--MENSAJE DE EXITO O FALLO-->
+								<div id="mensaje" style="display:none; padding: 10px; margin: 10px;"></div>
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-img">
+								<img src="../Img/Marcos.png" alt="">
+							</div>
+							<div class="slider-txt">
+								<h1>Marcos Serrano</h1>
+								<p>
+									Marcos es un experimentado bailarín y profesor de salsa, conocido por su estilo
+									enérgico y su habilidad para enseñar de manera clara y divertida. Con una gran
+									pasión por la música y el ritmo, Marcos hace que aprender salsa sea una experiencia
+									emocionante y accesible para todos.
+								</p>
+								<br>
+								<p>
+									Únete a sus clases y descubre cómo la salsa puede ser tanto divertida como técnica,
+									mientras te sumerges en su contagiosa energía y amor por el baile.
+								</p>
+								<div class="info" id="contenidoMarcos"></div>
+								 <!-- Formulario de Modificación -->
+								<div id="form-modificar" style="display:none; background:#fff; padding:20px; border:1px solid #ccc; margin-top:20px;">
+									<h3>Modificar Bailarín</h3>
+									<form id="form-modificar" action="../Php/modificarBailarin.php" method="POST">
+									  <input type="hidden" name="dni" id="mod-dni">
+									  <label>Nombre:</label><br>
+									  <input type="text" name="nombre" id="mod-nombre"><br>
+									  <label>Apellido:</label><br>
+									  <input type="text" name="apellido" id="mod-apellido"><br>
+									  <label>Teléfono:</label><br>
+									  <input type="text" name="telefono" id="mod-telefono"><br>
+									  <label>Dirección:</label><br>
+									  <input type="text" name="direccion" id="mod-direccion"><br><br>
+									  <button type="submit">Guardar Cambios</button>
+									  <button type="button" onclick="cerrarFormularioModificar()">Cancelar</button>
+									</form>
+								</div>
+								<!--MENSAJE DE EXITO O FALLO-->
+								<div id="mensaje" style="display:none; padding: 10px; margin: 10px;"></div>
+
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-img">
+								<img src="../Img/Unai.png" alt="">
+							</div>
+							<div class="slider-txt">
+								<h1>Unai Azkorra</h1>
+								<p>
+									Unai es un talentoso bailarín y profesor de cumbia, con una gran pasión por las
+									raíces de este baile tradicional. Su estilo se caracteriza por su alegría y su
+									habilidad para enseñar de forma clara y divertida, haciendo que todos disfruten del
+									ritmo contagioso de la cumbia.
+								</p>
+								<br>
+								<p>
+									Únete a sus clases y aprende a moverte al compás de la cumbia, mientras exploras su
+									historia y disfrutas de su vibrante energía.
+								</p>
+								<div class="info" id="contenidoUnai"></div>
+								 <!-- Formulario de Modificación -->
+								<div id="form-modificar" style="display:none; background:#fff; padding:20px; border:1px solid #ccc; margin-top:20px;">
+									<h3>Modificar Bailarín</h3>
+									<form id="form-modificar" action="../Php/modificarBailarin.php" method="POST">
+									  <input type="hidden" name="dni" id="mod-dni">
+									  <label>Nombre:</label><br>
+									  <input type="text" name="nombre" id="mod-nombre"><br>
+									  <label>Apellido:</label><br>
+									  <input type="text" name="apellido" id="mod-apellido"><br>
+									  <label>Teléfono:</label><br>
+									  <input type="text" name="telefono" id="mod-telefono"><br>
+									  <label>Dirección:</label><br>
+									  <input type="text" name="direccion" id="mod-direccion"><br><br>
+									  <button type="submit">Guardar Cambios</button>
+									  <button type="button" onclick="cerrarFormularioModificar()">Cancelar</button>
+									</form>
+								</div>
+								<!--MENSAJE DE EXITO O FALLO-->
+								<div id="mensaje" style="display:none; padding: 10px; margin: 10px;"></div>
+							</div>				
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="slider">
+							<div class="slider-img">
+								<img src="../Img/Luis.jpg" alt="">
+							</div>
+							<div class="slider-txt">
+								<h1>Luis Vazquez</h1>
+								<p>
+									Luis es un experto bailarín y profesor de flamenco, conocido por su profundidad
+									artística y su habilidad para transmitir la pasión de este baile tradicional
+									español. Con su experiencia y conocimiento, crea un ambiente donde los estudiantes
+									pueden conectar con el arte del flamenco, dominando sus pasos y giros con emoción y
+									técnica.
+								</p>
+								<br>
+								<p>
+									Únete a sus clases y vive la intensidad y la belleza del flamenco, mientras exploras
+									su poderosa expresión a través del baile.
+								</p>
+								<div class="info" id="contenidoLuis"></div>
+								 <!-- Formulario de Modificación -->
+								<div id="form-modificar" style="display:none; background:#fff; padding:20px; border:1px solid #ccc; margin-top:20px;">
+									<h3>Modificar Bailarín</h3>
+									<form id="form-modificar" action="../Php/modificarBailarin.php" method="POST">
+									  <input type="hidden" name="dni" id="mod-dni">
+									  <label>Nombre:</label><br>
+									  <input type="text" name="nombre" id="mod-nombre"><br>
+									  <label>Apellido:</label><br>
+									  <input type="text" name="apellido" id="mod-apellido"><br>
+									  <label>Teléfono:</label><br>
+									  <input type="text" name="telefono" id="mod-telefono"><br>
+									  <label>Dirección:</label><br>
+									  <input type="text" name="direccion" id="mod-direccion"><br><br>
+									  <button type="submit">Guardar Cambios</button>
+									  <button type="button" onclick="cerrarFormularioModificar()">Cancelar</button>
+									</form>
+								</div>
+								<!--MENSAJE DE EXITO O FALLO-->
+								<div id="mensaje" style="display:none; padding: 10px; margin: 10px;"></div>
+							</div>	
+						</div>
+					</div>
+				</div>
+				<div class="swiper-button-next"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-pagination"></div>
+			</div>
+		</div>
+	</div>
+	<iframe class="map"
+		src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5811.884979337311!2d-2.9091462!3d43.2526271!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4e4fdab13fb8e9%3A0x5c17901b185d6ca8!2sCODE%20AND%20DANCE!5e0!3m2!1ses!2ses!4v1743476216608!5m2!1ses!2ses"
+		width="100%" height="150" style="border: 50px;" allowfullscreen="" loading="lazy"
+		referrerpolicy="no-referrer-when-downgrade"></iframe>
+	<footer>
+		<p>¡Ven a desarrollar tus mejores pasos de baile!</p>
+		<!-- Creamos el nav redes sociales para usarlo en CSS-->
+		<nav class="redes_sociales">
+			<i class="fa-brands fa-instagram" aria-hidden="true"></i>
+			<i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+		</nav>
+		<p>Puedes contactarnos a través del:</p>
+		<!-- Añadimos ID del enlace interno -->
+		<h4 id="telefono">+34 642 217 499</h4>
+	</footer>
+	<script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+	<script src="../JavaScript/Script.js"></script>
+	<!-- Cargar script externo DE CURSOS -->
+	<script src="../JavaScript/transformar.js"></script>
+	<!--cARGA SCRIPT externo profesores-->
+	<script src="../JavaScript/profesores.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/* Importa la fuente 'Poppins' desde Google Fonts con varios pesos disponibles. */
+
+* {
+	
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+/* Elimina márgenes y padding por defecto de todos los elementos. 
+   Define box-sizing para que el padding y borde no afecten el tamaño total del elemento. 
+   También remueve subrayados y viñetas. */
+body {
+	height: 100%;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f5f5; /* Color de fondo suave */
+    display: flex;
+	flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;/* Ocupa al menos el alto de la ventana */
+}
+/* Aplica la fuente Poppins a todo el cuerpo.
+   Usa Flexbox para centrar vertical y horizontalmente el contenido. */
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px; /* Limitar el tamaño máximo del formulario */
+	margin-top: 120px; /* Ajusta según el tamaño de tu header */
+}
+/* Estilo del contenedor del formulario: color blanco, padding, esquinas redondeadas y sombra. */
+h1 {
+    font-size: 36px;
+    color: #DB241B; /* Rojo principal del diseño */
+    text-align: center;
+    margin-bottom: 20px;
+}
+/* Título del formulario, rojo, grande y centrado. */
+.form-content {
+    display: flex;
+    flex-direction: column;
+}
+/* El contenido del formulario se organiza en columna. */
+.input-field {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+/* Cada campo del formulario tiene margen inferior y se muestra en columna. */
+.input-field input {
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+/* Estilo de los campos de entrada: padding cómodo, bordes redondeados, sin contorno al hacer focus y transición suave. */
+.input-field input:focus {
+    border-color: #DB241B; /* Resaltar al poner el foco */
+}
+
+.btn-field {
+    text-align: center;
+}
+/* Alinea el botón al centro horizontalmente. */
+button {
+    background-color: #DB241B;
+    color: white;
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    width: 100%;
+}
+/* Botón principal del formulario: rojo, texto en blanco y mayúsculas, redondeado y ancho completo. */
+
+button:hover {
+    background-color: #A51A14;
+}
+
+#mensaje-exito {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+/* Estilo para mostrar mensaje de éxito debajo del formulario. */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    button {
+        font-size: 16px;
+    }
+}
+/* Estilos responsivos para dispositivos con pantalla pequeña (como móviles):
+   - Reduce el tamaño de título y botones.
+   - Ajusta el ancho y padding del contenedor para que se vea bien en pantallas angostas. */

@@ -1,0 +1,93 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<!-- Hace que la página sea responsiva (se adapte a móviles) -->
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>CODE AND DANCE</title>
+	<!-- Enlaces a archivos CSS para aplicar estilos -->
+	<link rel="stylesheet" href="../Css/Formulario.css">
+	<link rel="icon" type="image/png" href="../Img/CodeAndDance.png" sizes="144x144">
+	<link rel="stylesheet" href="../Css/HeaderFooter.css">
+	<link rel="stylesheet" href="../Css/CodeAndDance.css">
+	<!-- Librería de iconos FontAwesome -->
+	<script src="https://kit.fontawesome.com/353c22a094.js" crossorigin="anonymous"></script>
+	<!-- Librería CSS para carruseles Swiper -->
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+</head>
+
+<body>
+	<header id="header">
+	<!-- Logo con enlace que lleva a la página principal -->
+		<a href="CodeAndDance.html">
+			<img src="../Img/CodeAndDance.png" class="logo" alt="Logo de CTRL + GRILL">
+		</a>
+			<!-- Iconos de contacto -->
+		<nav class="iconos">
+			<a href="https://maps.app.goo.gl/6ZRzVCcnoWmrpr3V7" target="_blank">
+				<i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+			</a>
+			<a href="#telefono">
+				<i class="fa-solid fa-phone" aria-hidden="true"></i>
+			</a>
+		</nav>
+	</header>
+	<!-- Contenedor principal del formulario -->
+	<div class="container">
+		<div class="form-content">
+			<!-- Mensaje de éxito oculto inicialmente -->
+			<div id="mensaje-exito" style="display:none; color: green; font-weight: bold; margin-bottom: 15px;">
+				¡Inscripción registrada con éxito!
+			</div>
+			<!-- Formulario de inscripción -->
+			<form action="../Php/inscribir.php" method="POST">
+				<div class="input-field">
+					<input type="text" name="dni" placeholder="DNI" required>
+				</div>
+				<div class="input-field">
+					<input type="text" name="nombre" placeholder="Nombre" required>
+				</div>
+				<div class="input-field">
+					<input type="text" name="apellido" placeholder="Apellido" required>
+				</div>
+				<div class="input-field">
+					<input type="tel" name="telefono" placeholder="Teléfono" required>
+				</div>
+				<div class="input-field">
+					<input type="text" name="direccion" placeholder="Dirección" required>
+				</div>
+				<!-- Selector de curso -->
+				<div class="input-field">
+					<label for="curso">Selecciona un curso:</label>
+					<select name="curso" required>
+						<option value="">-- Elige un curso --</option>
+						<option value="11">Salsa</option>
+						<option value="12">Bachata</option>
+						<option value="13">Cumbia</option>
+						<option value="14">Flamenco</option>
+					</select>
+				</div>
+				<!-- Botón para enviar el formulario -->
+				<div class="btn-field">
+					<button type="submit">Inscribirse</button>
+				</div>
+			</form>
+
+		</div>
+	</div>
+	<!-- Script JavaScript externo para validaciones o interacciones -->
+	<script src="../JavaScript/scriptFormulario.js"></script>
+
+	<footer>
+		<p>¡Ven a desarrollar tus mejores pasos de baile!</p>
+		<nav class="redes_sociales">
+			<i class="fa-brands fa-instagram" aria-hidden="true"></i>
+			<i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+		</nav>
+		<p>Puedes contactarnos a través del:</p>
+		<h4 id="telefono">+34 642 217 499</h4>
+	</footer>
+</body>
+
+</html>

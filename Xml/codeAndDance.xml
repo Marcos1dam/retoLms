@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<CodeAndDance xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="codeAndDance.xsd.xsd">
+    <cursos>
+        <curso id="11">
+            <tipo>Salsa</tipo>
+            <horario>lunes y miercoles de 19:00 a 20:00</horario>
+            <nivel>principiante</nivel>
+            <precio>30</precio>
+            <plazas>20</plazas>
+            <profesor>1</profesor>
+            <bailarines>
+                <bailarin dni="12345678A"/>
+                <bailarin dni="87654321B"/>
+                <bailarin dni="23456789C"/>
+                <bailarin dni="34567890D"/>
+            </bailarines>
+            <fecha_inicio>2023-10-01</fecha_inicio>
+            <fecha_fin>2023-12-15</fecha_fin>
+        </curso>
+        <curso id="12">
+            <tipo>Bachata</tipo>
+            <horario>martes y jueves de 18:00 a 19:30</horario>
+            <nivel>intermedio</nivel>
+            <precio>40</precio>
+            <plazas>15</plazas>
+            <profesor>2</profesor>
+            <bailarines>
+                <bailarin dni="45678901E"/>
+                <bailarin dni="56789012F"/>
+                <bailarin dni="67890123G"/>
+                <bailarin dni="78901234H"/>
+            </bailarines>
+            <fecha_inicio>2023-11-01</fecha_inicio>
+            <fecha_fin>2024-01-15</fecha_fin>
+        </curso>
+        <curso id="13">
+            <tipo>Cumbia</tipo>
+            <horario>lunes y jueves de 20:00 a 21:30</horario>
+            <nivel>avanzado</nivel>
+            <precio>50</precio>
+            <plazas>12</plazas>
+            <profesor>3</profesor>
+            <bailarines>
+                <bailarin dni="89012345I"/>
+                <bailarin dni="90123456J"/>
+                <bailarin dni="01234567K"/>
+                <bailarin dni="12345678L"/>
+            </bailarines>
+            <fecha_inicio>2023-09-15</fecha_inicio>
+            <fecha_fin>2023-12-01</fecha_fin>
+        </curso>
+        <curso id="14">
+            <tipo>Flamenco</tipo>
+            <horario>miercoles y viernes de 17:00 a 18:30</horario>
+            <nivel>principiante</nivel>
+            <precio>35</precio>
+            <plazas>18</plazas>
+            <profesor>4</profesor>
+            <bailarines>
+                <bailarin dni="23456789M"/>
+                <bailarin dni="34567890N"/>
+                <bailarin dni="45678901O"/>
+                <bailarin dni="56789012P"/>
+            </bailarines>
+            <fecha_inicio>2023-10-10</fecha_inicio>
+            <fecha_fin>2024-02-01</fecha_fin>
+        </curso>
+    </cursos>
+    <profesores>
+        <profesor id="1">
+            <nombre>Marcos</nombre>
+            <apellido>Serrano</apellido>
+            <salario>1500</salario>
+            <email>marcos@email.com</email>
+            <administrador>true</administrador>
+            <cursos>
+                <curso id="11" tipo="salsa"/>
+            </cursos>
+        </profesor>
+        <profesor id="2">
+            <nombre>Karen</nombre>
+            <apellido>Meza</apellido>
+            <salario>1600</salario>
+            <email>karen@email.com</email>
+            <administrador>false</administrador>
+            <cursos>
+                <curso id="12" tipo="bachata"/>
+            </cursos>
+        </profesor>
+        <profesor id="3">
+            <nombre>Unai</nombre>
+            <apellido>Azkorra</apellido>
+            <salario>1700</salario>
+            <email>unai@email.com</email>
+            <administrador>false</administrador>
+            <cursos>
+                <curso id="13" tipo="Cumbia"/>
+            </cursos>
+        </profesor>
+        <profesor id="4">
+            <nombre>Luis</nombre>
+            <apellido>Vazquez</apellido>
+            <salario>1400</salario>
+            <email>luis@email.com</email>
+            <administrador>false</administrador>
+            <cursos>
+                <curso id="14" tipo="Flamenco"/>
+            </cursos>
+        </profesor>
+    </profesores>
+    <bailarines>
+        <bailarin dni="12345678A">
+            <nombre>Maria</nombre>
+            <apellido>Garcia</apellido>
+            <contacto>
+                <telefono1>123456789</telefono1>
+                <direccion1>Calle Falsa 123</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="87654321B">
+            <nombre>Nora</nombre>
+            <apellido>Yakouib</apellido>
+            <contacto>
+                <telefono1>654987321</telefono1>
+                <direccion1>Calle falsa 456</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="23456789C">
+            <nombre>Mikel</nombre>
+            <apellido>Garcia</apellido>
+            <contacto>
+                <telefono1>632145698</telefono1>
+                <direccion1>Calle Falsa 789</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="34567890D">
+            <nombre>Aengueru</nombre>
+            <apellido>Garmendia</apellido>
+            <contacto>
+                <telefono1>698745632</telefono1>
+                <direccion1>Calle Falsa 987</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="45678901E">
+            <nombre>Mikel</nombre>
+            <apellido>Munoz</apellido>
+            <contacto>
+                <telefono1>695741236</telefono1>
+                <direccion1>Calle False 654</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="56789012F">
+            <nombre>Aitor</nombre>
+            <apellido>Baila</apellido>
+            <contacto>
+                <telefono1>632658974</telefono1>
+                <direccion1>Calle Falsa 89</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="67890123G">
+            <nombre>Alexander</nombre>
+            <apellido>Pasa</apellido>
+            <contacto>
+                <telefono1>689547123</telefono1>
+                <direccion1>Calle Falsa 7</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="78901234H">
+            <nombre>Ander</nombre>
+            <apellido>Arilla</apellido>
+            <contacto>
+                <telefono1>656321487</telefono1>
+                <direccion1>Calle Falsa 8</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="89012345I">
+            <nombre>Sachin</nombre>
+            <apellido>Puntual</apellido>
+            <contacto>
+                <telefono1>696325874</telefono1>
+                <direccion1>Av Faksa 9</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="90123456J">
+            <nombre>Alex</nombre>
+            <apellido>Prieto</apellido>
+            <contacto>
+                <telefono1>632014987</telefono1>
+                <direccion1>Av Faksa 10</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="01234567K">
+            <nombre>Juan</nombre>
+            <apellido>Palo</apellido>
+            <contacto>
+                <telefono1>679432569</telefono1>
+                <direccion1>Calle Gas 11</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="12345678L">
+            <nombre>An</nombre>
+            <apellido>On</apellido>
+            <contacto>
+                <telefono1>633554411</telefono1>
+                <direccion1>Calle Atxuri 56</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="23456789M">
+            <nombre>Ekain</nombre>
+            <apellido>Fernandez</apellido>
+            <contacto>
+                <telefono1>666888555</telefono1>
+                <direccion1>Calle Calle 13</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="34567890N">
+            <nombre>Ander</nombre>
+            <apellido>Pelos</apellido>
+            <contacto>
+                <telefono1>636261656</telefono1>
+                <direccion1>Calle Direccion 14</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="45678901O">
+            <nombre>Inaki</nombre>
+            <apellido>Wiliams</apellido>
+            <contacto>
+                <telefono1>653201487</telefono1>
+                <direccion1>Calle Direccion 15</direccion1>
+            </contacto>
+        </bailarin>
+        <bailarin dni="56789012P">
+            <nombre>Iker</nombre>
+            <apellido>Muniain</apellido>
+            <contacto>
+                <telefono1>699622541</telefono1>
+                <direccion1>Calle Direccion 16</direccion1>
+            </contacto>
+        </bailarin>
+    </bailarines>
+</CodeAndDance>
